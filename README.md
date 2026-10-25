@@ -1,3 +1,13 @@
+## Français
+
+Monorepo FreelanceFlow, une place de marché freelance avec code applicatif et fonctions associées. Exemple : explorer les modules et démarrer l’application en suivant les instructions du dépôt.
+
+## English
+
+FreelanceFlow monorepo, a freelance marketplace with its application code and related features. Example: explore the modules and run the app using the repository instructions.
+
+---
+
 # Project
 <img width="663" height="183" alt="Image" src="https://github.com/user-attachments/assets/1a920eb5-e581-44ce-bcef-2ebf0566777f" />
 
